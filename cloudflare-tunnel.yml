@@ -1,0 +1,15 @@
+tunnel: YOUR_TUNNEL_ID_HERE
+credentials-file: /path/to/credentials.json
+
+ingress:
+  - hostname: yourdomain.com
+    service: http://localhost:3000
+  - service: http_status:404
+
+# Additional options
+originRequest:
+  noTLSVerify: false
+  connectTimeout: 30s
+
+# Logging
+loglevel: info
